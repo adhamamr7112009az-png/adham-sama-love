@@ -1,0 +1,74 @@
+body{
+    margin:0;
+    font-family:Tahoma;
+    background:#ffeef4;
+    overflow-x:hidden;
+    text-align:center;
+}
+
+.card,
+.message-card{
+    width:85%;
+    max-width:500px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:30px;
+    box-shadow:0 0 30px rgba(255,105,180,.25);
+}
+
+.profile{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid pink;
+}
+
+input{
+    width:80%;
+    padding:15px;
+    border-radius:15px;
+    border:2px solid pink;
+    margin-top:20px;
+}
+
+button{
+    width:80%;
+    border:none;
+    background:#ffb6c1;
+    color:#7d2957;
+    padding:15px;
+    border-radius:15px;
+    margin-top:20px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.love-btn{
+    margin-bottom:30px;
+}
+
+.hidden{
+    display:none;
+}
+
+.heart{
+    position:fixed;
+    font-size:30px;
+    animation:fly 10s linear infinite;
+}
+
+@keyframes fly{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-150px);
+    }
+}
+
+audio{
+    width:90%;
+    margin-bottom:40px;
+}
